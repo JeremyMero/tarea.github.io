@@ -1,0 +1,113 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FONDO ANIMADO */
+body {
+    font-family: Arial, sans-serif;
+    color: white;
+    min-height: 100vh;
+
+    background: linear-gradient(
+        -45deg,
+        #020617,
+        #0f172a,
+        #020617,
+        #020617
+    );
+    background-size: 400% 400%;
+    animation: fondo 12s ease infinite;
+}
+
+@keyframes fondo {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* NAV */
+nav {
+    background: #020617;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #38bdf8;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* CONTENIDO */
+main {
+    background: rgba(2, 6, 23, 0.8);
+    padding: 30px;
+    max-width: 900px;
+    margin: 40px auto;
+    border-radius: 15px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #94a3b8;
+}
+
+/* ---------- IMÁGENES DE CONTENIDO ---------- */
+.img-contenido {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px;
+    border-radius: 12px;
+}
+
+/* Imágenes dentro de tarjetas */
+.card img {
+    max-height: 200px;
+    object-fit: contain;
+}
+
+/* ===== BANNER SIN RECORTE ===== */
+.banner {
+    width: 100%;
+    background-color: #000;
+    text-align: center;
+}
+
+.banner img {
+    width: 100%;
+    max-height: 260px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ===== VIDEOS PEQUEÑOS Y CENTRADOS ===== */
+.video-seccion {
+    margin: 40px auto;
+    text-align: center;
+}
+
+.video-seccion h2 {
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+.video-seccion video {
+    width: 45%;          /* 👈 tamaño controlado */
+    max-width: 480px;    /* 👈 no se agranda */
+    height: auto;
+    border-radius: 14px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+}
